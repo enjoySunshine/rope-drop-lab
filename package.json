@@ -1,0 +1,14 @@
+{
+  "name": "rope-drop-lab",
+  "version": "7.5.1",
+  "description": "Rope drop layout",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {"test": "node --test"},
+  "dependencies": {
+    "@turf/distance": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1",
+    "@turf/meta": "7.5.1"
+  }
+}
